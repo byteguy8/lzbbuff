@@ -1,0 +1,4 @@
+*
+!.gitignore
+!lzbbuff.h
+!lzbbuff.c
